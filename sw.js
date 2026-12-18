@@ -1,6 +1,6 @@
 // Offline support: the game is one HTML file. Fetch it fresh when online (so updates arrive) and
 // fall back to the stored copy when offline. Co-op still needs the internet.
-const CACHE = 'aperture-revolution-mxtlst7h';
+const CACHE = 'aperture-revolution-mxtnbn1p';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
